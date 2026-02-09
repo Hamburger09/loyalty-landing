@@ -12,12 +12,14 @@ body {
 
 /* EDIT COLORS HERE */
 :root {
-  --primary-color: #6366f1;
-  --secondary-color: #4f46e5;
-  --accent-color: #8b5cf6;
-  --text-dark: #1f2937;
-  --text-light: #6b7280;
-  --background: #f9fafb;
+  --primary-color: #26afe0;
+  --secondary-color: #521ccf;
+  --accent-color: #f5e963;
+  --purple-gradient: #d863f5;
+  --coral-gradient: #f46464;
+  --text-dark: #212121;
+  --text-light: #454545;
+  --background: #ffffff;
 }
 
 .container {
@@ -28,11 +30,7 @@ body {
 
 /* Header */
 header {
-  background: linear-gradient(
-    135deg,
-    var(--primary-color),
-    var(--accent-color)
-  );
+  background: linear-gradient(135deg, #26afe0, #521ccf);
   color: white;
   padding: 60px 20px;
   text-align: center;
@@ -53,7 +51,11 @@ header {
 .hero {
   padding: 80px 20px;
   text-align: center;
-  background: var(--background);
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    rgba(38, 175, 224, 0.05) 100%
+  );
 }
 
 .hero h1 {
@@ -72,20 +74,21 @@ header {
 /* Download Button */
 .download-btn {
   display: inline-block;
-  background: var(--primary-color);
+  background: linear-gradient(135deg, #26afe0, #521ccf);
   color: white;
   padding: 18px 50px;
   font-size: 1.2em;
   border-radius: 50px;
   text-decoration: none;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+  box-shadow: 0 4px 20px rgba(38, 175, 224, 0.4);
+  font-weight: 600;
 }
 
 .download-btn:hover {
-  background: var(--secondary-color);
+  background: linear-gradient(135deg, #521ccf, #d863f5);
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+  box-shadow: 0 6px 25px rgba(82, 28, 207, 0.5);
 }
 
 .download-btn::before {
@@ -118,10 +121,67 @@ header {
   padding: 30px;
   border-radius: 15px;
   transition: transform 0.3s ease;
+  background: linear-gradient(
+    135deg,
+    rgba(38, 175, 224, 0.1),
+    rgba(82, 28, 207, 0.1)
+  );
+  border: 2px solid transparent;
+  background-clip: padding-box;
 }
 
 .feature-card:hover {
   transform: translateY(-5px);
+  border: 2px solid rgba(38, 175, 224, 0.3);
+  box-shadow: 0 10px 30px rgba(38, 175, 224, 0.2);
+}
+
+.feature-card:nth-child(1) {
+  background: linear-gradient(
+    135deg,
+    rgba(38, 175, 224, 0.15),
+    rgba(82, 28, 207, 0.15)
+  );
+}
+
+.feature-card:nth-child(2) {
+  background: linear-gradient(
+    135deg,
+    rgba(245, 233, 99, 0.2),
+    rgba(129, 167, 75, 0.15)
+  );
+}
+
+.feature-card:nth-child(3) {
+  background: linear-gradient(
+    135deg,
+    rgba(216, 99, 245, 0.15),
+    rgba(78, 111, 251, 0.15)
+  );
+}
+
+.feature-card:nth-child(4) {
+  background: linear-gradient(
+    135deg,
+    rgba(244, 100, 100, 0.15),
+    rgba(151, 52, 170, 0.15)
+  );
+}
+
+.feature-card:nth-child(5) {
+  background: linear-gradient(
+    135deg,
+    rgba(38, 175, 224, 0.15),
+    rgba(129, 167, 75, 0.15)
+  );
+}
+
+.feature-card:nth-child(6) {
+  background: linear-gradient(
+    135deg,
+    rgba(129, 167, 75, 0.2),
+    rgba(82, 28, 207, 0.1)
+  );
 }
 
 .feature-icon {
@@ -143,7 +203,11 @@ header {
 /* Description Section */
 .description {
   padding: 80px 20px;
-  background: var(--background);
+  background: linear-gradient(
+    135deg,
+    rgba(245, 233, 99, 0.1),
+    rgba(38, 175, 224, 0.1)
+  );
 }
 
 .description-content {
@@ -167,7 +231,7 @@ header {
 
 /* Footer */
 footer {
-  background: var(--text-dark);
+  background: linear-gradient(135deg, #212121, #454545);
   color: white;
   text-align: center;
   padding: 40px 20px;
